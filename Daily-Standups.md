@@ -1,4 +1,20 @@
 ***
+9/27/2021
+***
+Ethan - finished review sheet; 2 of the main components somewhat working for project; today I'll working adm prep, qc prep for tomorrow
+
+Colin - worked on project over the weekend, trailheads, adm/qc prep; 
+
+Chris - worked on trailheads, studying over weekend; working on project today
+
+Camron - studying, getting ready for tests, qc, took a practice cert; studying for qc today
+
+Tyler - took practice exam, studying; today studying for qc tomorrow
+
+Matthew - studying trailheads; 
+
+Last Sprint Retrospective = https://docs.google.com/document/d/15Jk_hy4u37Nwak2IU8rCX5jaIrVNS6QjLbXIDZd6R-o/edit?usp=sharing
+***
 9/24/2021
 ***
 Ethan - changed some org settings to better fit our purposes/studied; today starting in earnest with converting pages
