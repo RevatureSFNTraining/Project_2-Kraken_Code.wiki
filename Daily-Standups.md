@@ -1,4 +1,20 @@
 ***
+9/28/2021
+***
+Matthew - Studied for QC/adm. Started on project and getting VScode setup.
+
+Ethan - Worked on navigation for project. Prepped for adm on Thursday.
+
+Chris - Working on project. Studied for QC.
+
+Camron - Started on project. Worked on QC/adm prep.
+
+Tyler - Loves Salesforce. Studied for QC.
+
+Colin - Focused on QC prep.
+
+
+***
 9/27/2021
 ***
 Ethan - finished review sheet; 2 of the main components somewhat working for project; today I'll working adm prep, qc prep for tomorrow
