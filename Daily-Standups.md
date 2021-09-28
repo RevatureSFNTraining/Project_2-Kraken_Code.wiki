@@ -1,4 +1,17 @@
+***
+9/28/2021
+***
+Matthew - Studied for QC/adm. Started on project and getting VScode setup. Going to work on aura migration.
 
+Ethan - Worked on navigation and header for project. Prepped for adm on Thursday. Going to focus on transaction page.
+
+Chris - Studied for QC. Looking over trailheads, resources, and client requests. Getting started today.
+
+Camron - Worked on tranfering inventory page to aura. Going to add requested functionality. Adm and QC prep.
+
+Tyler - Loves Salesforce. Studied for QC. Working on P2. Almost migrated. Going to study for adm.
+
+Colin - Focused on QC prep. Going to finish migration and start on requested features.
 
 ***
 9/27/2021
