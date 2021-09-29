@@ -1,4 +1,20 @@
 ***
+9/29/2021
+***
+Ethan - finished migrating original page, added some JS to main harness. Shifting gears to Admin cert prep today.
+
+Camron - finished transferring, has been studying for Admin. Planning on implementing a new record form and on studying for cert today.
+
+Chris - ran into some VS Code issues with migration; sorting through those today. Will see if Dev Console is better. Prepping for practice cert exam.
+
+Matthew - plans to finish migrating to aura today; has been studying for Admin certs.
+
+Colin - finished migrating, has implemented new features. Will spend most of the day prepping for Admin cert.
+
+Tyler - still loves salesforce. Started topic exams, focusing on specific topics of Admin cert so that it's not overwhelming. Will look at testing for p2 this weekend.
+
+AS A GROUP UNIT - figuring out login functionality for p2
+***
 9/28/2021
 ***
 Matthew - Studied for QC/adm. Started on project and getting VScode setup. Going to work on aura migration.
