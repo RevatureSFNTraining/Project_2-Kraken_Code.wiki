@@ -1,4 +1,20 @@
 ***
+9/30/2021
+***
+Matthew - Finished migrating. Going to start on new feature. Been studying for cert.
+
+Ethan - Finished with functionality. Allotted time for new component. Thinking about how to deploy and login functionality.
+
+Camron - Structure and functionality good to go. Going to work on adm prep and notes.
+
+Chris - Good start on project. Looked over notes for aura. Finish migration today hopefully and add new feature.
+
+Tyler - Finished migrating. Working on adm prep today.
+
+Colin - Polishing project. Prep for adm.
+
+
+***
 9/29/2021
 ***
 Ethan - finished migrating original page, added some JS to main harness. Shifting gears to Admin cert prep today.
