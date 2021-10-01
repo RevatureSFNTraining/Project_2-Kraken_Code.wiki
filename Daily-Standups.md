@@ -1,4 +1,20 @@
 ***
+10/1/2021
+***
+
+Ethan - Passed cert! Got main component on builder. Thinking about sales/service implementation.
+
+Tyler - Studying for adm. Going to add more features for p2.
+
+Camron - Focusing on adm. Features good to go.
+
+Matthew - Mostly done with feature. Studyging for adm.
+
+Chris - Migration mostly done. Good start on feature. Going to study for adm and work on feature.
+
+Colin - Studying for adm. Added footer.
+
+***
 9/30/2021
 ***
 Matthew - Finished migrating. Going to start on new feature. Been studying for cert.
