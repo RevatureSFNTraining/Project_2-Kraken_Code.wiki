@@ -1,4 +1,19 @@
 ***
+10/4/2021
+***
+Ethan - testing for pages and service cloud is done! 
+
+Ty - studied this weekend; testing today.
+
+Matthew - started testing, finished features, has been studying; took a practice test this weekend
+
+Colin - studied for exams / QC this weekend. Finished testing!
+
+Chris - studied over the weekend. Done with features / migration; working on testing and styling today
+
+Cam - aiming to finish testing today and styling; client requirements are met
+
+***
 10/1/2021
 ***
 
