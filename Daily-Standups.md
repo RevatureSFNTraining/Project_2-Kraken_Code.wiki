@@ -1,4 +1,19 @@
 ***
+10/5/2021
+***
+Ethan - sales cloud implementation and testing; studying for qc
+
+Ty - finished functionality and started testing; studying for qc
+
+Matthew - Finished testing; still needs some styling
+
+Colin - In polishing mode for project, maybe a bit more styling; studying for qc
+
+Chris - Got testing done for additional component requirement; almost done with migration; 
+
+Cam - bug fixing yesterday, testing/styling today
+
+***
 10/4/2021
 ***
 Ethan - testing for pages and service cloud is done! 
