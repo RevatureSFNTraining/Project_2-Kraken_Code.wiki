@@ -1,4 +1,19 @@
 ***
+10/6/2021
+***
+Ethan - Project completed; Added toast functionality
+
+Ty - Project completed; Studying for ADM
+
+Matthew - Project completed; still needs some styling
+
+Colin - Changed toast format; 
+
+Chris - Is kinda sleepy; Might add toast to page; Otherwise completed with project
+
+Cam - Project completed; Studying for ADM
+
+***
 10/5/2021
 ***
 Ethan - sales cloud implementation and testing; studying for qc
