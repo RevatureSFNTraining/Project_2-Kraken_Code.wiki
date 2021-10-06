@@ -5,9 +5,9 @@ Ethan - Project completed; Added toast functionality
 
 Ty - Project completed; Studying for ADM
 
-Matthew - Project completed; still needs some styling
+Matthew - Project completed; Working on using Github in VS Code
 
-Colin - Changed toast format; 
+Colin - Project completed; Changed toast format
 
 Chris - Is kinda sleepy; Might add toast to page; Otherwise completed with project
 
