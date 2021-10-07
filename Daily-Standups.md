@@ -13,6 +13,8 @@ Ty - Studied for ADM; Working on trailheads
 
 Camron - Studied for ADM
 
+Sprint Retrospective P2 - https://docs.google.com/document/d/1dmE5BaKxXo4q9M6cNiGpymlZ8gUFlK8aYTUQZ5Wo5ls/edit?usp=sharing
+
 ***
 10/6/2021
 ***
