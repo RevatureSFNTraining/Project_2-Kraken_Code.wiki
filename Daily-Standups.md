@@ -1,8 +1,17 @@
 ***
 10/7/2021
 ***
-Colin - Studied for adm and worked on trailheads.
+Colin - Studied for ADM and worked on trailheads.
 
+Ethan - Worked on Pd1 practice Exam
+
+Chris - Studied for ADM and worked on trailheads.
+
+Matthew - Studied for ADM
+
+Ty - Studied for ADM; Working on trailheads
+
+Camron - Studied for ADM
 
 ***
 10/6/2021
