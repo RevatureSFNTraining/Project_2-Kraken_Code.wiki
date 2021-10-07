@@ -1,4 +1,10 @@
 ***
+10/7/2021
+***
+Colin - Studied for adm and worked on trailheads.
+
+
+***
 10/6/2021
 ***
 Ethan - Project completed; Added toast functionality
