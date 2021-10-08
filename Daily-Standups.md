@@ -3,6 +3,21 @@
 ***
 Colin - Studied for ADM and worked on trailheads.
 
+Ethan - Worked on PD1 practice Exam and worked on trailheads.
+
+Chris - Studied for ADM with topic exams.
+
+Matthew - Studied for ADM and doing trailheads.
+
+Ty - Studied for ADM and working on trailheads. Got together with Scrum master
+
+Camron - Studied for ADM, going to work on Trailheads
+
+***
+10/7/2021
+***
+Colin - Studied for ADM and worked on trailheads.
+
 Ethan - Worked on Pd1 practice Exam
 
 Chris - Studied for ADM and worked on trailheads.
