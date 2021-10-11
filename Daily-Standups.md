@@ -1,17 +1,17 @@
 ***
-10/8/2021
+10/11/2021
 ***
-Colin - Studied for ADM and worked on trailheads.
+Colin - Studying for ADM.
 
-Ethan - Worked on PD1 practice Exam and worked on trailheads.
+Ethan - Almost finished first LWC trailmix. Started working on a few challenges. Going to work more on LWC notes.
 
-Chris - Studied for ADM with topic exams.
+Chris - Studied for ADM with topic exams and some studying for LWC.
 
-Matthew - Studied for ADM and doing trailheads.
+Matthew - Passed ADM and doing trailheads.
 
-Ty - Studied for ADM and working on trailheads. Got together with Scrum master
+Ty - Studying for ADM.
 
-Camron - Studied for ADM, going to work on Trailheads
+Camron - Studying for ADM, going to work on Trailheads
 
 ***
 10/7/2021
